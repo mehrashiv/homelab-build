@@ -1,0 +1,15 @@
+This repository is dual-licensed by content type.
+
+1. Source code: MIT License (see LICENSE-MIT)
+   - Python scripts and other code, e.g. modules/*/design/**, tools/**
+
+2. Everything else: Creative Commons Attribution-ShareAlike 4.0 International
+   (CC BY-SA 4.0; see LICENSE-CC-BY-SA-4.0,
+   https://creativecommons.org/licenses/by-sa/4.0/)
+   - 3D models and print files (STL, 3MF, STEP), renders, photos, documentation,
+     requirements, decision records and the bill of materials
+
+Copyright (c) 2026 Shiv Mehra
+
+Exception: prior-art/ contains earlier designs by the same authors under the same terms.
+Third-party trademarks and product names are used only to identify compatible hardware.

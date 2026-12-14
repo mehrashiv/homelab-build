@@ -1,0 +1,18 @@
+# Measurements
+
+Single source of truth for dimensions used in design scripts. Each value names its evidence.
+Measure with calipers where possible and record the tolerance.
+
+| Item | Dimension | Value (mm) | Method | Evidence |
+|---|---|---|---|---|
+| UniFi USW-Pro-XG-8-PoE | W × D × H | 210.4 × 173.8 × 43.7 | Spec sheet | [unifi-switch-dimensions.png](photos/unifi-switch-dimensions.png) |
+| MeLE Quieter2 | Length | 131 | Measured | [mele-length.jpg](photos/mele-length.jpg) |
+| MeLE Quieter2 | Width | 81 | Measured | [mele-width.jpg](photos/mele-width.jpg) |
+| MeLE Quieter2 | Thickness | 18.3 | Measured | [mele-thickness.jpg](photos/mele-thickness.jpg) |
+| MeLE brick | Length | ≈ 70 | Measured | [brick-length.jpg](photos/brick-length.jpg) |
+| MeLE brick | Height (standing on long side) | ≈ 49, must be ≤ 50 for v0 fit | Measured | [brick-height.jpg](photos/brick-height.jpg) |
+| MeLE brick | Cable-end width | ≈ 29 | Measured | [brick-cable-end-width.jpg](photos/brick-cable-end-width.jpg) |
+| MeLE brick | Prong clip | n/a | Photo | [brick-plug-clip.jpg](photos/brick-plug-clip.jpg) |
+| MeLE bricks on power strip | Spacing | n/a | Photo | [mele-bricks-on-strip.jpg](photos/mele-bricks-on-strip.jpg) |
+| Extension cord (candidate PLUGTUL 16/3) | Socket | TBD | Photo | [extension-cord-candidate.jpg](photos/extension-cord-candidate.jpg) |
+| DeskPi TL1 frame | Hole pattern | 236.525 c-c, 1U = 44.45 | Spec / EIA | [deskpi-rack-frame.png](photos/deskpi-rack-frame.png) |

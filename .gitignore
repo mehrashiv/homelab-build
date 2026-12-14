@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Slicer output is machine-specific; commit STL/3MF, not G-code
+*.gcode
+*.bgcode
+*.tmp
+.DS_Store
+.vscode/
+# Original upload; extracted copy lives in prior-art/
+/10in-rack-homelab.zip

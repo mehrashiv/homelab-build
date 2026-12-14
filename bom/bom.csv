@@ -1,0 +1,13 @@
+category,item,qty,module,status,approx_price_usd,source,notes
+equipment,DeskPi RackMate TL1 10U,1,rack,owned,,,
+equipment,UniFi USW-Pro-XG-8-PoE,1,unifi-switch,owned,,,
+equipment,MeLE Quieter2 (2D/2Q),3,mele-cluster,owned,,,12V/2A USB-C non-PD
+equipment,Sodola 9-port 2.5G switch,1,sodola-switch,owned,,,
+equipment,Minisforum NAD9,1,nad9,owned,,,
+equipment,Intel NUC,1,nuc,owned,,,model TBD
+equipment,GL.iNet GL-RM4PE KVM,1,kvm,candidate,,,
+filament,Prusament PETG,TBD,all,to-buy,,Printed Solid,free shipping over $50
+fastener,M3 bolts + nuts (assorted 8-16 mm),TBD,all,to-buy,,,joining split parts
+fastener,M5 cage nuts + screws,TBD,all,to-buy,,,verify M5 (Q7)
+power,TBD per redesign,,power,candidate,,,see requirements/04-power.md
+cooling,TBD per redesign,,cooling,candidate,,,see requirements/05-cooling.md
