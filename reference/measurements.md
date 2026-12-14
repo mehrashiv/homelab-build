@@ -2,6 +2,7 @@
 
 Single source of truth for dimensions used in design scripts. Each value names its evidence.
 Measure with calipers where possible and record the tolerance.
+Evidence for new measurements is usually a local-only file, written as `local: inbox/<file>`.
 
 | Item | Dimension | Value (mm) | Method | Evidence |
 |---|---|---|---|---|

@@ -32,3 +32,4 @@
 | 2026-12-13 | Scaffolded repo from the v0 zip. v0 designs archived read-only in `prior-art/10in-rack-homelab-v0/`. Requirements baseline written (IDs SYS/RACK/PRT/GEAR/LAY/PWR/COOL/NET). ADRs 0001–0004 recorded from v0 decisions. |
 | 2026-12-13 | License chosen: CC BY-SA 4.0 (designs, models, docs) + MIT (code). `LICENSE` explains the split. |
 | 2026-12-13 | git-lfs installed and verified (STL/images → LFS). Pushed to public repo github.com/mehrashiv/homelab-build (`main`); commits use GitHub noreply email. |
+| 2026-12-13 | Added `inbox/` as the local-only reference library (gitignored; only extracted facts are committed), `reference/datasheets.md` (links), `reference/inspiration/` (links), `tools/check_photo_gps.py`. Existing photos verified: no GPS data. |

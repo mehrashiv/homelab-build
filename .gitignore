@@ -10,3 +10,7 @@ venv/
 .vscode/
 # Original upload; extracted copy lives in prior-art/
 /10in-rack-homelab.zip
+
+# Drop zone: raw context dumps stay local
+/inbox/*
+!/inbox/README.md
