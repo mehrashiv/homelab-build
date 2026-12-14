@@ -1,10 +1,10 @@
-# Keystone patch panels (front + rear)
+# Keystone patch panels (switch panel units + KVM rear panel)
 
-- **Status:** Requirements (awaiting redesign input)
+- **Status:** Requirements drafted (PP-001..015); design not started. Two straight-through switch panel units (tray style, like the reference) + one regular faceplate-only KVM panel at the rear.
 - **Rack position:** U?–U? (see [rack layout](../../requirements/03-rack-layout.md))
 - **Requirements:** [requirements.md](requirements.md)
 - **Prior art (reference only):** none
-- **Gear:** GEAR-007
+- **Gear:** GEAR-007 (×2 switch units, ×1 KVM panel)
 
 ![render](images/render.png)
 

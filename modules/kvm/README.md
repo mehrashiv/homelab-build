@@ -1,6 +1,6 @@
 # GL.iNet GL-RM4PE KVM mount
 
-- **Status:** Requirements (awaiting redesign input)
+- **Status:** Requirements: tray includes the KVM rear patch panel (proposed, ADR 0006)
 - **Rack position:** U?–U? (see [rack layout](../../requirements/03-rack-layout.md))
 - **Requirements:** [requirements.md](requirements.md)
 - **Prior art (reference only):** none

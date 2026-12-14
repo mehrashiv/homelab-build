@@ -1,4 +1,4 @@
-# Intel NUC mount
+# Intel NUC (D54250WYKH) mount
 
 - **Status:** Requirements (awaiting redesign input)
 - **Rack position:** U?–U? (see [rack layout](../../requirements/03-rack-layout.md))
