@@ -12,5 +12,5 @@ Items that block requirements. When one is resolved, record the answer and link 
 | Q6 | Extension cord choice and socket size (if AC bricks stay). | PWR-002/003 | Open (from v0) |
 | Q7 | Are the rack screws really M5? | RACK-005 | Verify by measurement |
 | Q8 | Do the post side-face holes line up for side-mounted brackets? | COOL (if side fans stay) | Verify by test fit |
-| Q9 | Dimensions for Sodola, NAD9, NUC, KVM, patch panels. | GEAR-004..008 | Measure |
+| Q9 | Dimensions for the UniFi 54 V adapter (GEAR-012), NAD9, NUC, KVM, patch panels. Sodola: case size confirmed by measurement; still to measure the barrel-jack size and bottom wall-mount hole positions. | GEAR-004..008, GEAR-012 | Measure |
 | Q10 | Are any MeLE ports within 3–4 mm of the rear corners? | NET-003 | Verify by measurement |

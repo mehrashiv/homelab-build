@@ -1,8 +1,8 @@
 category,item,qty,module,status,approx_price_usd,source,notes
 equipment,DeskPi RackMate TL1 10U,1,rack,owned,,,
-equipment,UniFi USW-Pro-XG-8-PoE,1,unifi-switch,owned,,,
+equipment,UniFi USW-Pro-XG-8-PoE,1,unifi-switch,owned,,,includes 54V external adapter (IEC C14 inlet) + wall-mount plates
 equipment,MeLE Quieter2 (2D/2Q),3,mele-cluster,owned,,,12V/2A USB-C non-PD
-equipment,Sodola 9-port 2.5G switch,1,sodola-switch,owned,,,
+equipment,Sodola 9-port 2.5G switch (8x2.5G + 1x10G SFP+),1,sodola-switch,owned,,,190x100x28 mm; DC 12V/2A barrel; AC 100-240V adapter included
 equipment,Minisforum NAD9,1,nad9,owned,,,
 equipment,Intel NUC,1,nuc,owned,,,model TBD
 equipment,GL.iNet GL-RM4PE KVM,1,kvm,candidate,,,

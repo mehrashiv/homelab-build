@@ -16,4 +16,7 @@ Evidence for new measurements is usually a local-only file, written as `local: i
 | MeLE brick | Prong clip | n/a | Photo | [brick-plug-clip.jpg](photos/brick-plug-clip.jpg) |
 | MeLE bricks on power strip | Spacing | n/a | Photo | [mele-bricks-on-strip.jpg](photos/mele-bricks-on-strip.jpg) |
 | Extension cord (candidate PLUGTUL 16/3) | Socket | TBD | Photo | [extension-cord-candidate.jpg](photos/extension-cord-candidate.jpg) |
+| Sodola 2.5G switch (8× 2.5G + 1× 10G SFP+) | W × D × H | 190 × 100 × 28 | Vendor spec; owner measured 2026-12-13 and it matches (tolerance not recorded) | local: inbox/Screenshot 2026-12-13 214520.png |
+| Sodola 2.5G switch | Weight | 0.49 kg | Manual spec | [manual](https://manuals.plus/m/c0cef4040f1eab492dca38798dcace95aa6d9dd10a0f25c66ff05b03c095379a) |
+| Sodola 2.5G switch | Rear: DC 12 V barrel jack + grounding screw; barrel size | TBD | Vendor listing image | local: inbox/Screenshot 2026-12-13 214551.png |
 | DeskPi TL1 frame | Hole pattern | 236.525 c-c, 1U = 44.45 | Spec / EIA | [deskpi-rack-frame.png](photos/deskpi-rack-frame.png) |
